@@ -1,0 +1,57 @@
+<script setup lang="ts">
+import { ref } from 'vue'
+
+const valorX = ref(0);
+const valorY = ref(0);
+const resultado = ref(0);
+
+function dividir() {
+    resultado.value = valorX.value / valorY.value
+}
+
+</script>
+
+<template>
+    <div class="divTudo">
+        <h2>Divisão</h2>
+        <div class="dividir">
+            <input type="number" v-model="valorX" placeholder="Digite o número" />
+            <input type="number" v-model="valorY" placeholder="Digite o número" />
+            <button @click="dividir">Dividir</button>
+        </div>
+
+        <div>
+            <p>Resultado é: {{ resultado }}</p>
+        </div>
+    </div>
+</template>
+
+<style>
+.divTudo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 40px;
+}
+
+h2{
+    font-size: 35px;
+    color: goldenrod;
+}
+
+button{
+    background-color: gold;
+    color: brown;
+    border-color: gold;
+    font-weight: bold;
+    width: 70px;
+    height: 30px;
+    border-radius: 5px;
+}
+
+.dividir{
+    display: flex;
+    gap: 10px;
+}
+</style>
