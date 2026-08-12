@@ -45,7 +45,7 @@ button{
     color: brown;
     border-color: gold;
     font-weight: bold;
-    width: 80px;
+    width: 85px;
     height: 30px;
     border-radius: 5px;
 }
@@ -53,5 +53,10 @@ button{
 .subtrair{
     display: flex;
     gap: 10px;
+}
+
+p{
+    color: brown;
+    font-size: 20px;
 }
 </style>

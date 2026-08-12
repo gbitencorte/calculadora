@@ -55,4 +55,8 @@ button{
     gap: 10px;
 }
 
+p{
+    color: brown;
+    font-size: 20px;
+}
 </style>

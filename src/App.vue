@@ -136,7 +136,7 @@ button{
   justify-content: center;
   flex-direction: column;
   gap: 10px;
-  margin-top: 40px;
+  margin-top: 70px;
   margin-bottom: 40px;
 }
 </style>
